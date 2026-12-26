@@ -30,3 +30,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: deploying on the machine
+        run: echo "deploying the code"
