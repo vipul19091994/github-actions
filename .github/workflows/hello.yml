@@ -1,18 +1,22 @@
-#workflow
+#workflow (No Identation is required)
 #should have name
 
 name: hello
-#on tells when the workflow should run
+#on tells when the workflow should run (Identation is needed)
 on:
   workflow_dispatch: 
 
 #jobs
 # should be inside the workflow
 
-#Job tells what the workflow should do
+#Job tells what the workflow should do, there can be one or more than one jobs, hence we write jobs
+#Jobs is an object, hence we need to give identation
 jobs:
+#1st job gives identation
   say-hello:
+#creates an ephermal container with ubuntu running
     runs-on: ubuntu-latest
+#that ephermal container will have steps to execute and hence name those steps and run:, run has the command
     steps:
-      - name: say hello to everyone
-        run: echo "Hello everyone"
+      - name: say hello to everyone #(name of the step)
+        run: echo "Hello everyone" #(run has the command)
