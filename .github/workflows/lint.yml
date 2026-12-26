@@ -1,0 +1,7 @@
+#Goal of workflow
+# whenever someone pushes the python code, the linter should check if the syntax, indentation is correct or not
+
+name: Linting
+on:
+  push:
+    paths: "*.py"
