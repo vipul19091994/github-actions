@@ -10,12 +10,14 @@ on:
 jobs:
   code:
     runs-on: ubuntu-latest
-    #this step will automatically clone the code of current branch in runner.
     steps:
+     #this step will automatically clone the code of current branch in runner.
       - name: checkout/clone the code
         uses: actions/checkout@v4
-
+    # This step will install the linter
       - name: Install Linter
         run: pip install ruff
-
+    # This step will check the files using linter
+      - name: check files using linter
+        run: ruff check .
       
